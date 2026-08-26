@@ -107,5 +107,5 @@ When I'm not exploring technology, you'll probably find me customizing my Arch L
 ---
 
 ```bash
-root@ahmed:~$ echo "Still reading the documentation."
+root@ahmed:~$ sudo pacman -Syu
 ```
