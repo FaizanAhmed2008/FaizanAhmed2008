@@ -64,7 +64,7 @@ Status           : Online<br>
 ---
 
 
-## $ feh ~./#202_sybau.jpge
+## $ feh ~./#202_who!.jpge
 
 <p align="center">
   <img src="wobbuffet.jpg" alt="useless photo!" style="width:100%; max-width:1280px; height:auto;">
@@ -107,5 +107,5 @@ When I'm not exploring technology, you'll probably find me customizing my Arch L
 ---
 
 ```bash
-root@ahmed:~$ echo "Still reading the documentation."
+root@ahmed:~$ sudo !!
 ```
